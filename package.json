@@ -1,0 +1,17 @@
+{
+  "name": "creative-ops-showcase",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Patterns from an internal platform for ad creative operations: a budget-capped LLM gateway, change-aware function deploys, a rule-based watchlist with Slack actions, and an MCP server.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check:llm-imports": "node scripts/check-llm-imports.js",
+    "leak-scan": "bash scripts/leak-scan.sh",
+    "ci": "npm test && npm run check:llm-imports",
+    "mcp": "node src/mcp-server/server.js"
+  }
+}
